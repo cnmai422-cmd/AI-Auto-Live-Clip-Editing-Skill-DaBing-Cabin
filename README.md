@@ -1,6 +1,6 @@
-# 演出直播切片剪辑 · 大冰的小屋
+# AI自动演出直播切片剪辑skill · 大冰的小屋
 
-[下载 WorkBuddy Skill 和完整源码](https://github.com/cnmai422-cmd/live-song-clips-dabingdexiaowu/raw/refs/heads/main/live-song-clips.zip)
+[下载 WorkBuddy Skill 和完整源码](https://github.com/cnmai422-cmd/AI-Auto-Live-Performance-Clip-Editing-Skill-DaBing-Cabin/raw/refs/heads/main/live-song-clips.zip)
 
 在 WorkBuddy 的技能管理中导入 ZIP，或解压后查看 SKILL.md、scripts、assets 和 references。剪映草稿脚本需要 macOS 和剪映专业版。使用自己的演出录像、字体和剪映样板，依赖与设置见包内 references/jianying.md。
 
